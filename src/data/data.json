@@ -211,7 +211,57 @@
     "featured": true
   }
 ],
-  "experience": [],
+  
+"experience": [
+  {
+    "id": 1,
+    "company": "Betopia Group",
+    "position": "Junior Shopify Developer",
+    "type": "Professional Experience",
+    "startDate": "May 2026",
+    "endDate": "August 2026",
+    "duration": "4 Months",
+    "description": "Worked as a Junior Shopify Developer, contributing to Shopify store design and development while collaborating with the UI/UX team.",
+    "responsibilities": [
+      "Contributed to Shopify store design and development.",
+      "Collaborated with the UI/UX team to transform design concepts into functional, responsive web interfaces.",
+      "Worked on e-commerce websites and landing pages, including healthcare and hospital-related projects.",
+      "Focused on creating clean layouts and user-friendly experiences across different devices.",
+      "Gained practical experience in Shopify development and professional teamwork."
+    ],
+    "technologies": [
+      "Shopify",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
+  },
+  {
+    "id": 2,
+    "company": "BrightSkills",
+    "position": "Frontend Web Developer Intern",
+    "type": "Internship",
+    "startDate": "May 2025",
+    "endDate": "November 2025",
+    "duration": "6 Months",
+    "description": "Completed a six-month internship as a Frontend Web Developer, gaining practical exposure to frontend development in a professional environment.",
+    "responsibilities": [
+      "Gained practical exposure to frontend web development.",
+      "Strengthened my understanding of building and refining user-facing web interfaces.",
+      "Improved my frontend development skills and understanding of responsive web design."
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "BOOTSTRAP",
+      "TAILWIND CSS",
+      "JavaScript",
+      "REACT.JS",
+      "NEXT.JS",
+      "GIT & GITHUB"
+    ]
+  }
+],
   "socialLinks": [
     {
       "id": "github",
@@ -229,9 +279,27 @@
       "url": ""
     }
   ],
-  "contact": {
-    "email": "",
-    "heading": "",
-    "description": ""
+  
+"contact": {
+  "heading": "Let's build something great together.",
+  "description": "Have an idea, a project, or an opportunity in mind? I'd love to hear from you. Let's connect and create something meaningful together.",
+  "email": "",
+  "whatsapp": "",
+  "emailLabel": "Send an Email",
+  "whatsappLabel": "Message on WhatsApp"
+},
+"socialLinks": [
+  {
+    "platform": "GitHub",
+    "url": ""
+  },
+  {
+    "platform": "LinkedIn",
+    "url": ""
+  },
+  {
+    "platform": "Facebook",
+    "url": ""
   }
+]
 }
