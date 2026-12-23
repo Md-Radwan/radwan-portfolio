@@ -67,8 +67,150 @@
       }
     ]
   },
-  "skills": [],
-  "projects": [],
+  
+"skills": [
+  {
+    "category": "Programming Languages",
+    "items": [
+      { "name": "JavaScript", "icon": "javascript" },
+      { "name": "TypeScript", "icon": "typescript" }
+    ]
+  },
+  {
+    "category": "Frontend Development",
+    "items": [
+      { "name": "HTML5", "icon": "html5" },
+      { "name": "CSS3", "icon": "css3" },
+      { "name": "React.js", "icon": "react" },
+      { "name": "Next.js", "icon": "nextdotjs" }
+    ]
+  },
+  {
+    "category": "CSS Frameworks",
+    "items": [
+      { "name": "Tailwind CSS", "icon": "tailwindcss" },
+      { "name": "Bootstrap", "icon": "bootstrap" }
+    ]
+  },
+  {
+    "category": "UI Libraries & Components",
+    "items": [
+      { "name": "HeroUI", "icon": "heroui" },
+      { "name": "shadcn/ui", "icon": "shadcnui" }
+    ]
+  },
+  {
+    "category": "Backend Development",
+    "items": [
+      { "name": "Node.js", "icon": "nodedotjs" },
+      { "name": "Express.js", "icon": "express" }
+    ]
+  },
+  {
+    "category": "Authentication & Security",
+    "items": [
+      { "name": "JWT", "icon": "jwt" },
+      { "name": "Better Auth", "icon": "betterauth" }
+    ]
+  },
+  {
+    "category": "Database",
+    "items": [
+      { "name": "MongoDB", "icon": "mongodb" }
+    ]
+  },
+  {
+    "category": "Payment Integration",
+    "items": [
+      { "name": "SSLCommerz", "icon": "sslcommerz" }
+    ]
+  },
+  {
+    "category": "Tools & Version Control",
+    "items": [
+      { "name": "Git", "icon": "git" },
+      { "name": "GitHub", "icon": "github" }
+    ]
+  },
+  {
+    "category": "Design Tools",
+    "items": [
+      { "name": "Figma", "icon": "figma" }
+    ]
+  }
+],
+  
+"projects": [
+  {
+    "id": 1,
+    "slug": "bazardor",
+    "title": "BazarDor",
+    "category": "Web Application",
+    "image": "/images/projects/bazardor.png",
+    "description": "A modern grocery price tracking platform designed to help users explore grocery products, browse categories, and monitor price changes through an intuitive interface.",
+    "technologies": [
+      "Next.js",
+      "JavaScript",
+      "MongoDB",
+      "Better Auth",
+      "Tailwind CSS",
+      "HeroUI"
+    ],
+    "liveUrl": "",
+    "githubUrl": "",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "slug": "fit-log",
+    "title": "Fit-Log",
+    "category": "Web Application",
+    "image": "/images/projects/fit-log.png",
+    "description": "A fitness and workout planning application where users can explore workout activities, discover exercise information, and organize their personal workout plans.",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "daisyUI",
+      "Lucide React"
+    ],
+    "liveUrl": "",
+    "githubUrl": "",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "slug": "gearrent",
+    "title": "GearRent",
+    "category": "Rental Marketplace",
+    "image": "/images/projects/gearrent.png",
+    "description": "An equipment rental marketplace concept that connects equipment owners with customers through equipment listings and rental booking functionality.",
+    "technologies": [
+      "Next.js",
+      "JavaScript",
+      "Tailwind CSS"
+    ],
+    "liveUrl": "",
+    "githubUrl": "",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "slug": "shobaimile",
+    "title": "ShobaiMile",
+    "category": "Social Platform",
+    "image": "/images/projects/shobaimile.png",
+    "description": "A community-driven event management platform designed to help people discover, create, join, and manage social service events.",
+    "technologies": [
+      "Next.js",
+      "JavaScript",
+      "Tailwind CSS"
+    ],
+    "liveUrl": "",
+    "githubUrl": "",
+    "featured": true
+  }
+],
   "experience": [],
   "socialLinks": [
     {
