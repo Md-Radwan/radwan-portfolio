@@ -2,6 +2,7 @@ import {
   siBetterauth,
   siBootstrap,
   siCss,
+  siDaisyui,
   siExpress,
   siFigma,
   siGit,
@@ -10,6 +11,7 @@ import {
   siHtml5,
   siJavascript,
   siJsonwebtokens,
+  siLucide,
   siMongodb,
   siNextdotjs,
   siNodedotjs,
@@ -26,6 +28,8 @@ import { CreditCard } from "lucide-react";
 // - `css3` maps to `siCss` (title "CSS"): `siCss3` no longer exists
 //   in the package; `siCss` is the current CSS logo export.
 // - `jwt` maps to `siJsonwebtokens`: there is no `siJwt` export.
+// - `daisyui` maps to `siDaisyui` and `lucidereact` to `siLucide`:
+//   both verified against the installed package.
 const SIMPLE_ICONS = {
   javascript: siJavascript,
   typescript: siTypescript,
@@ -42,6 +46,8 @@ const SIMPLE_ICONS = {
   jwt: siJsonwebtokens,
   betterauth: siBetterauth,
   mongodb: siMongodb,
+  daisyui: siDaisyui,
+  lucidereact: siLucide,
   git: siGit,
   github: siGithub,
   figma: siFigma,

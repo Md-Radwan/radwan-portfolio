@@ -1,15 +1,16 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const NAV_LINKS = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Tech Stack", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Experience", href: "#experience" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/#home" },
+  { label: "About", href: "/#about" },
+  { label: "Tech Stack", href: "/#skills" },
+  { label: "Projects", href: "/#projects" },
+  { label: "Experience", href: "/#experience" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 const focusRing =
@@ -49,19 +50,19 @@ export default function Navbar() {
         aria-label="Primary"
         className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-5 sm:h-[4.5rem] sm:px-6 lg:px-8"
       >
-        <a
-          href="#home"
+        <Link
+          href="/#home"
           onClick={closeMenu}
           aria-label="Md Radwan — back to home"
           className={`font-heading text-xl font-bold tracking-wide text-foreground transition-colors hover:text-brand ${focusRing}`}
         >
           RADWAN<span className="text-brand">.</span>
-        </a>
+        </Link>
 
         <ul className="hidden items-center gap-7 lg:flex lg:gap-9">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
-              <a
+              <Link
                 href={link.href}
                 className={`group relative py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground ${focusRing}`}
               >
@@ -70,19 +71,19 @@ export default function Navbar() {
                   aria-hidden="true"
                   className="absolute inset-x-0 bottom-0 h-px origin-left scale-x-0 bg-brand transition-transform duration-300 group-hover:scale-x-100"
                 />
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
 
         <div className="flex items-center gap-3">
-          <a
-            href="#contact"
+          <Link
+            href="/#contact"
             className={`hidden items-center gap-1.5 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-[0_0_24px_rgba(198,243,107,0.25)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand/90 hover:shadow-[0_0_32px_rgba(198,243,107,0.4)] lg:inline-flex ${focusRing}`}
           >
             Let&apos;s Talk
             <ArrowUpRight aria-hidden="true" className="size-4" />
-          </a>
+          </Link>
 
           <button
             type="button"
@@ -110,7 +111,7 @@ export default function Navbar() {
             <ul className="mx-auto w-full max-w-7xl space-y-1 px-5 py-4 sm:px-6">
               {NAV_LINKS.map((link) => (
                 <li key={link.href}>
-                  <a
+                  <Link
                     href={link.href}
                     onClick={closeMenu}
                     className={`flex items-center justify-between rounded-xl px-4 py-3 font-heading text-base font-medium text-foreground transition-colors hover:bg-surface hover:text-brand ${focusRing}`}
@@ -120,18 +121,18 @@ export default function Navbar() {
                       aria-hidden="true"
                       className="size-4 text-muted-foreground"
                     />
-                  </a>
+                  </Link>
                 </li>
               ))}
               <li className="pt-3">
-                <a
-                  href="#contact"
+                <Link
+                  href="/#contact"
                   onClick={closeMenu}
                   className={`flex items-center justify-center gap-1.5 rounded-full bg-brand px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-brand/90 ${focusRing}`}
                 >
                   Let&apos;s Talk
                   <ArrowUpRight aria-hidden="true" className="size-4" />
-                </a>
+                </Link>
               </li>
             </ul>
           </nav>
