@@ -22,9 +22,50 @@
     ]
   },
   "about": {
-    "summary": "",
-    "paragraphs": [],
-    "highlights": []
+    "heading": "More than just writing code — I love building things.",
+    "description": "I'm Md Radwan, a Full-Stack Web Developer based in Dhaka, Bangladesh. I enjoy turning ideas into modern, responsive, and user-friendly web applications — and along the way I'm studying for a Bachelor of Business Administration at Tejgaon College.",
+    "story": "My journey into development began with curiosity about how the websites and apps we use every day are actually built. That curiosity turned into a habit of building: over the past two years I have been creating projects with modern web technologies, learning something new with every build. Programming interests me across the whole stack — from crafting clean, intuitive interfaces on the front end to building reliable logic on the back end.",
+    "goal": "At the moment I'm focused on growing as an AI-driven full-stack web developer, deepening my skills across the entire development process. Studying business alongside development gives me a wider view of how products create real value, and my goal is to combine both strengths to build useful, thoughtful web experiences — and turn that into a long-term career in software development.",
+    "info": [
+      {
+        "label": "Location",
+        "value": "Dhaka, Bangladesh"
+      },
+      {
+        "label": "Education",
+        "value": "BBA — Tejgaon College"
+      },
+      {
+        "label": "Currently Learning",
+        "value": "AI-Driven Full-Stack Web Development"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Business Administration",
+        "institution": "Tejgaon College",
+        "status": "Currently studying"
+      },
+      {
+        "degree": "Higher Secondary Certificate",
+        "institution": "Barishal Helal Uddin Ahmed College",
+        "status": "Completed"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Problem-Solving & Logical Thinking",
+        "description": "Programming has taught me to break big problems into smaller, logical steps — and to keep refining an idea until it actually works."
+      },
+      {
+        "title": "Patience",
+        "description": "Debugging rarely rewards rushing. Writing code has taught me to stay patient, test carefully, and trust the process."
+      },
+      {
+        "title": "Continuous Learning",
+        "description": "Technology never stands still, and neither do I. Every project is a chance to learn a new tool, a new concept, or a better way of building."
+      }
+    ]
   },
   "skills": [],
   "projects": [],
