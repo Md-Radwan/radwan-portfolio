@@ -1,0 +1,54 @@
+{
+  "profile": {
+    "name": "Md Radwan",
+    "title": "Full-Stack Web Developer",
+    "tagline": "Building digital experiences that bring ideas to life.",
+    "summary": "I build modern, responsive, and user-friendly web applications using modern web technologies.",
+    "location": "Dhaka, Bangladesh",
+    "profileImage": "/images/profile.png",
+    "stats": [
+      {
+        "value": "2+",
+        "label": "Years building projects"
+      },
+      {
+        "value": "JS / TS",
+        "label": "Programming languages"
+      },
+      {
+        "value": "Full Stack",
+        "label": "Development focus"
+      }
+    ]
+  },
+  "about": {
+    "summary": "",
+    "paragraphs": [],
+    "highlights": []
+  },
+  "skills": [],
+  "projects": [],
+  "experience": [],
+  "socialLinks": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": ""
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "url": ""
+    }
+  ],
+  "contact": {
+    "email": "",
+    "heading": "",
+    "description": ""
+  }
+}
